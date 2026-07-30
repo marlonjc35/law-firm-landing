@@ -1,26 +1,36 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+@theme {
+  /* Navy — primary brand palette */
+  --color-navy-50: #f0f5ff;
+  --color-navy-100: #e0eaff;
+  --color-navy-200: #c7d8f5;
+  --color-navy-300: #9bb8e8;
+  --color-navy-400: #6590d4;
+  --color-navy-500: #4270bf;
+  --color-navy-600: #3358a0;
+  --color-navy-700: #2a4783;
+  --color-navy-800: #1a365d;
+  --color-navy-900: #0a2540;
+  --color-navy-950: #061a30;
+
+  /* Gold — accent / CTA */
+  --color-gold-300: #e0c896;
+  --color-gold-400: #d4af6a;
+  --color-gold-500: #c5a572;
+  --color-gold-600: #a88a5c;
+  --color-gold-700: #8a7048;
+
+  /* Fonts */
+  --font-serif: var(--font-playfair);
+  --font-sans: var(--font-inter);
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: #ffffff;
+  color: var(--color-navy-900);
 }
