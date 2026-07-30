@@ -8,6 +8,9 @@
 
 # Silva & Associados – Advocacia Especializada
 
+💻 **Demonstração:** [https://law-firm-landing-nu.vercel.app](https://law-firm-landing-nu.vercel.app)
+📂 **Código-fonte:** [https://github.com/marlonjc35/landing-page-advocacia](https://github.com/marlonjc35/landing-page-advocacia)
+
 Landing page profissional (one-page) para escritório de advocacia, construída com Next.js 15, Tailwind CSS e TypeScript. Design moderno e minimalista, totalmente responsiva, com SEO otimizado e formulário de contato integrado.
 
 ## ✨ Funcionalidades
