@@ -1,3 +1,10 @@
+# Silva & Associados – Advocacia Especializada
+CLIQUE NO LINK E TENHA ACESSO A DEMONSTRAÇÃO DO PROJETO (DE MODO OPERACIONAL) NA HORA SEM TER QUE INSTALAR NADA >> 
+💻 **Demonstração:** [https://law-firm-landing-nu.vercel.app](https://law-firm-landing-nu.vercel.app)
+📂 **Código-fonte:** [https://github.com/marlonjc35/landing-page-advocacia](https://github.com/marlonjc35/landing-page-advocacia)
+
+Landing page profissional (one-page) para escritório de advocacia, construída com Next.js 15, Tailwind CSS e TypeScript. Design moderno e minimalista, totalmente responsiva, com SEO otimizado e formulário de contato integrado.
+
 <p align="center">
   <img src="public/preview.png" alt="Silva & Associados – Preview" width="100%" />
 </p>
@@ -6,12 +13,7 @@
   <img src="public/demo.gif" alt="Silva & Associados – Demonstração" width="100%" />
 </p>
 
-# Silva & Associados – Advocacia Especializada
 
-💻 **Demonstração:** [https://law-firm-landing-nu.vercel.app](https://law-firm-landing-nu.vercel.app)
-📂 **Código-fonte:** [https://github.com/marlonjc35/landing-page-advocacia](https://github.com/marlonjc35/landing-page-advocacia)
-
-Landing page profissional (one-page) para escritório de advocacia, construída com Next.js 15, Tailwind CSS e TypeScript. Design moderno e minimalista, totalmente responsiva, com SEO otimizado e formulário de contato integrado.
 
 ## ✨ Funcionalidades
 
