@@ -142,10 +142,6 @@ A Vercel detecta automaticamente o Next.js — nenhuma configuração extra é n
 | `npm run start` | Servidor de produção |
 | `npm run lint` | Verificação ESLint |
 
-## 📄 Licença
-
-Este projeto está sob a licença MIT. Veja o arquivo [LICENSE](LICENSE) para mais detalhes.
-
 ---
 
 Desenvolvido como projeto de portfólio. O conteúdo (nomes, endereços, depoimentos) é fictício.
