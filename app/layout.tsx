@@ -17,7 +17,7 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://silva-associados.vercel.app"),
+  metadataBase: new URL("https://law-firm-landing-nu.vercel.app"),
   title: {
     default: "Silva & Associados – Advocacia Especializada | Excelência Jurídica",
     template: "%s | Silva & Associados",
@@ -40,7 +40,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "pt_BR",
-    url: "https://silva-associados.vercel.app",
+    url: "https://law-firm-landing-nu.vercel.app",
     siteName: "Silva & Associados – Advocacia Especializada",
     title: "Silva & Associados – Advocacia Especializada | Excelência Jurídica",
     description:
@@ -79,7 +79,7 @@ const jsonLd = {
   name: "Silva & Associados – Advocacia Especializada",
   description:
     "Escritório de advocacia com mais de 20 anos de experiência oferecendo soluções jurídicas personalizadas.",
-  url: "https://silva-associados.vercel.app",
+  url: "https://law-firm-landing-nu.vercel.app",
   telephone: "+55 11 4000-1234",
   email: "contato@silvaassociados.com",
   address: {

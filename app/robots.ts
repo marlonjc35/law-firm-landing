@@ -6,6 +6,6 @@ export default function robots(): MetadataRoute.Robots {
       userAgent: "*",
       allow: "/",
     },
-    sitemap: "https://silva-associados.vercel.app/sitemap.xml",
+    sitemap: "https://law-firm-landing-nu.vercel.app/sitemap.xml",
   };
 }

@@ -44,3 +44,5 @@ next-env.d.ts
 # codely-cli
 /.codely-cli
 /mem-log
+
+.vercel
